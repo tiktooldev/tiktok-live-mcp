@@ -56,6 +56,14 @@ Add to `.vscode/mcp.json`:
 }
 ```
 
+## Try it on Glama
+
+The server is listed on [Glama](https://glama.ai/mcp/servers/tiktooldev/tiktok-live-mcp). There you can browse its tools, check its quality score, and test it online with the [MCP Inspector](https://glama.ai/mcp/inspector) before installing.
+
+[![tiktok-live-mcp MCP server](https://glama.ai/mcp/servers/tiktooldev/tiktok-live-mcp/badges/score.svg)](https://glama.ai/mcp/servers/tiktooldev/tiktok-live-mcp)
+
+It is also in the official [MCP Registry](https://registry.modelcontextprotocol.io) as `io.github.tiktooldev/tiktok-live-mcp`.
+
 ## Configuration
 
 | Env var | Default | Notes |
