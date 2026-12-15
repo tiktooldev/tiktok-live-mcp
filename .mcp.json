@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "tiktok-live": {
+      "command": "npx",
+      "args": ["-y", "tiktok-live-mcp"],
+      "env": { "TIKTOOLS_API_KEY": "${TIKTOOLS_API_KEY}" }
+    }
+  }
+}
