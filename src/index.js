@@ -3,7 +3,7 @@ import { McpServer } from '@modelcontextprotocol/sdk/server/mcp.js';
 import { StdioServerTransport } from '@modelcontextprotocol/sdk/server/stdio.js';
 import { z } from 'zod';
 
-const VERSION = '0.2.4';
+const VERSION = '0.2.6';
 const DEFAULT_BASE = 'https://api.tik.tools';
 const UPGRADE = 'https://tik.tools/pricing';
 const TIMEOUT_MS = 20000;
@@ -30,7 +30,7 @@ function safeBase(raw) {
   console.error(`Refusing untrusted API base "${raw}"; using ${DEFAULT_BASE}`);
   return DEFAULT_BASE;
 }
-const BASE = safeBase(process.env.TIKTOOLS_API_BASE || process.env.TIKTOOL_API_BASE);
+const BASE = safeBase(process.env.TIKTOOLS_API_BASE || process.env.TIKTOOL_API_BASE || process.env.TIKTOOL_BASE_URL);
 
 const server = new McpServer({ name: 'tiktok-live-mcp', version: VERSION });
 

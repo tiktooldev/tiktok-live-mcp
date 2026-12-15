@@ -1,6 +1,6 @@
 {
   "name": "tiktok-live-mcp",
-  "version": "0.2.4",
+  "version": "0.2.6",
   "mcpName": "io.github.tiktooldev/tiktok-live-mcp",
   "description": "MCP server for the TikTok LIVE API - detect live creators, room and creator data, gifts, and leaderboards from any TikTok LIVE stream.",
   "type": "module",
@@ -40,7 +40,7 @@
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "1.29.0",
-    "zod": "3.23.8"
+    "zod": "3.25.76"
   },
   "devDependencies": {
     "typescript": "^5.7.0"

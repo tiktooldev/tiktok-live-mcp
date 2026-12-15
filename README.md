@@ -261,6 +261,11 @@ wss://api.tik.tools/?uniqueId=<username>&apiKey=YOUR_KEY
 
 Full docs: [tik.tools/docs](https://tik.tools/docs)
 
+## Changes in 0.2.6
+
+- Installs cleanly with pnpm and other strict package managers (zod 3.25).
+- `TIKTOOL_BASE_URL` accepted as an alias for the API base override (tik.tools hosts only).
+
 ## Changes in 0.2.4
 
 - Registry metadata: `mcpName` for the official MCP Registry, `glama.json`, a `Dockerfile` for container hosts, and an MCPB `manifest.json` for one-click local installs.
