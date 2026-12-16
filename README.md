@@ -1,5 +1,7 @@
 # TikTok LIVE MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tiktooldev-tiktok-live-mcp-9441da06/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tiktooldev-tiktok-live-mcp-9441da06)
+
 An MCP (Model Context Protocol) server that gives Claude, Cursor, VSCode and any MCP client live access to TikTok LIVE data: detect who is live, pull room and creator data, gift catalogs and regional leaderboards across 44 regions, straight from a chat prompt.
 
 Powered by the [tik.tools](https://tik.tools) platform. Sandbox is a 7-day evaluation, no credit card; after 7 days requests return "Evaluation period ended" until you pick a plan. Full unmasked leaderboards, league and gaming boards, the eligible-creator recruiting feed, and the real-time event WebSocket are available at [tik.tools/pricing](https://tik.tools/pricing).
